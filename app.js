@@ -4,6 +4,8 @@
 
   const homeView = document.getElementById("home-view");
   const thankYouView = document.getElementById("thank-you-view");
+  const businessNameEl = document.getElementById("business-name");
+  const businessIntroEl = document.getElementById("business-intro");
   const footerNameEl = document.getElementById("footer-business-name");
   const packsListEl = document.getElementById("packs-list");
   const sliderPrevBtn = document.getElementById("slider-prev");
@@ -71,6 +73,8 @@
 
   function initHeaderAndFooter() {
     document.title = `${config.businessName} — Order Small Chops`;
+    if (businessNameEl) businessNameEl.textContent = config.businessName;
+    if (businessIntroEl) businessIntroEl.textContent = config.intro;
     if (footerNameEl) footerNameEl.textContent = config.businessName;
   }
 
